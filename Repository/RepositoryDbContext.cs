@@ -8,6 +8,19 @@ public class RepositoryDbContext : DbContext
     public DbSet<Currency> Currencies { get; set; }
     public DbSet<User> Users { get; set; }
 
+    public RepositoryDbContext()
+    : base()
+    {
+    }
+
+    protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+    {
+        if (!optionsBuilder.IsConfigured)
+        {
+            //optionsBuilder.UseSqlite("Data Source=c://temp//currency_app.db");
+        }
+    }
+
     public RepositoryDbContext(DbContextOptions<RepositoryDbContext> options)
     : base(options)
     {
