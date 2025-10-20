@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Services/">
+    <Project Path="Services/CurrencyService/CurrencyService.csproj" Id="983e6b4e-6457-467f-87d2-d90505384e79" />
+    <Project Path="Services/UserService/UserService.csproj" />
+    <Project Path="Services/CbrUpdateService/CbrUpdateService.csproj" />
+  </Folder>
+  <Project Path="CurrencyApp.Tests/CurrencyApp.Tests.csproj" Id="329fcca3-e78d-4642-b95d-07dd396944d3" />
+  <Project Path="Models/CommonModels.csproj" Id="06d518cc-7b20-41c3-97ad-6fea3a557b04" />
+  <Project Path="Repository/Repository.csproj" />
+</Solution>
